@@ -1,3 +1,5 @@
+// 10/10
+
 package com.systemerr.usaco;
 
 import java.io.FileNotFoundException;
